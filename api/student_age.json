@@ -1,0 +1,8 @@
+{
+  "students": [
+    { "name": "Alice", "age": 16 },
+    { "name": "Bob", "age": 17 },
+    { "name": "Charlie", "age": 15 }
+  ]
+}
+

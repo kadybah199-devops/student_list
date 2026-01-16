@@ -1,9 +1,8 @@
 FROM python:3.13-slim
 
-LABEL maintainer="Votre Nom <votre@email.com>"
+LABEL maintainer=" Kady kadt@email.com"
 
 RUN apt update -y && apt install -y \
-    python-dev \
     python3-dev \
     libsasl2-dev \
     libldap2-dev \
@@ -23,4 +22,3 @@ VOLUME ["/data"]
 EXPOSE 5000
 
 CMD ["python3", "./student_age.py"]
-
